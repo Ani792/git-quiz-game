@@ -1,8 +1,13 @@
+
 # Git Quiz Game
 
 ## Description
 
 A quiz game project developed as part of a university group assignment.
+## Team Members
+- Ani - Quiz Questions
+- Iveta - Timer Logic
+- Marieta - Results Page
 
 ## Technologies
 
