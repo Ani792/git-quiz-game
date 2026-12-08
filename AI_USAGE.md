@@ -11,7 +11,6 @@ Each team member fills in their own section.
 - **Can I explain my code?** Yes, it loads the quiz questions and answer options and checks whether the selected answer matches the right one.
 
 ## Iveta: Timer Feature
-## Iveta: Timer Feature
 - **Tools used:** ChatGPT, Claude
 - **What I used it for:** Writing the countdown logic for the timer.
 - **A prompt that mattered:** How to create a countdown timer in JavaScript for a quiz game?
