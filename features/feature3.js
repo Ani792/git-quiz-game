@@ -21,3 +21,5 @@ function showResults(finalScore) {
   `;
 }
 
+//Feature 3 -Results Display
+//Developed by Marieta Shahvaladyan
