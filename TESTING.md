@@ -9,11 +9,13 @@ For each feature: what you checked by hand, what happened, and any bugs you foun
 | [e.g. Click "Next" on the last card] | [It goes back to the first card] | [It showed an empty card] | No, fixed in pull request #[number] |
 | | | | |
 
-## Feature 2: [name] (tested by [name])
+## Feature 2: Timer (tested by Iveta)
 
 | What I checked | Expected | What happened | OK? |
 | --- | --- | --- | --- |
-| | | | |
+|---|---|---|---|
+| Timer countdown | Timer goes from 15 to 0 | Timer decreased every second | Yes |
+| Time is up | Wrong answer is counted when time is 0 | Showed "Time is up!" | Yes | | | | |
 
 ## Feature 3: [name] (tested by [name])
 
