@@ -1,3 +1,4 @@
+
 const questions = [
   // EASY QUESTIONS (1-10)
   {
@@ -366,25 +367,42 @@ const questions = [
   }
 ];
 
-function getRandomQuestions() {
-  const easy = questions.filter(q => q.difficulty === "Easy");
-  const medium = questions.filter(q => q.difficulty === "Medium");
-  const hard = questions.filter(q => q.difficulty === "Hard");
+// Fisher-Yates shuffle algorithm
+function shuffleArray(array) {
+  const shuffled = [...array];
 
-  easy.sort(() => Math.random() - 0.5);
-  medium.sort(() => Math.random() - 0.5);
-  hard.sort(() => Math.random() - 0.5);
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const randomIndex = Math.floor(Math.random() * (i + 1));
+
+    [shuffled[i], shuffled[randomIndex]] = [
+      shuffled[randomIndex],
+      shuffled[i]
+    ];
+  }
+
+  return shuffled;
+}
+
+// Select 10 random questions:
+// 4 Easy, 3 Medium, 3 Hard
+function getRandomQuestions() {
+  const easy = shuffleArray(
+    questions.filter(q => q.difficulty === "Easy")
+  );
+
+  const medium = shuffleArray(
+    questions.filter(q => q.difficulty === "Medium")
+  );
+
+  const hard = shuffleArray(
+    questions.filter(q => q.difficulty === "Hard")
+  );
 
   const selected = [
-    easy[0],
-    ...easy.slice(1, 4),
+    ...easy.slice(0, 4),
     ...medium.slice(0, 3),
     ...hard.slice(0, 3)
   ];
 
-  const first = selected.shift();
-
-  selected.sort(() => Math.random() - 0.5);
-
-  return [first, ...selected];
+  return shuffleArray(selected);
 }
