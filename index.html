@@ -1,48 +1,76 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our App</title>
+  <title>Git Quiz Game</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header>
-    <h1>Our App</h1>
-    <p>One sentence about what this app does for UFAR students.</p>
+    <h1>Git Quiz Game</h1>
+    <p>Challenge your Git knowledge!</p>
   </header>
 
   <main>
-    <!-- Each feature has its own section. Only change YOUR section here. -->
+
     <section id="feature1">
-      <h2>Feature 1</h2>
-      <div id="feature1-content"></div>
+      <h2>Ready for the Challenge?</h2>
+
+      <p>Test your Git knowledge with 10 random questions!</p>
+
+      <div class="levels">
+        <span class="easy">Easy</span>
+        <span class="medium">Medium</span>
+        <span class="hard">Hard</span>
+      </div>
+
+      <p>15 seconds per question</p>
+      <p>10 points for every correct answer</p>
+      <p>Three difficulty levels are automatically mixed!</p>
+
+      <button id="start-btn">Start Quiz</button>
     </section>
 
-    <section id="feature2">
-      <h2>Feature 2</h2>
-      <div id="feature2-content"></div>
+    <section id="feature2" hidden>
+
+      <div class="info">
+        <span id="question-number"></span>
+        <span id="timer">15</span>
+      </div>
+
+      <span id="difficulty"></span>
+
+      <div class="progress">
+        <div id="progress-bar"></div>
+      </div>
+
+      <h2 id="question"></h2>
+
+      <div id="answers"></div>
+
+      <p id="streak-message"></p>
+      <p id="explanation"></p>
+
+      <button id="next-btn" hidden>Next Question</button>
+
     </section>
 
-    <section id="feature3">
-      <h2>Feature 3</h2>
+    <section id="feature3" hidden>
       <div id="feature3-content"></div>
     </section>
 
-    <section id="feature4">
-      <h2>Feature 4</h2>
-      <div id="feature4-content"></div>
-    </section>
   </main>
 
   <footer>
-    <p>Made by our team for the course Become a Student, UFAR.</p>
+    <p>Made by our team for UFAR students.</p>
   </footer>
 
-  <!-- Each feature has its own JavaScript file. -->
   <script src="features/feature1.js"></script>
   <script src="features/feature2.js"></script>
   <script src="features/feature3.js"></script>
-  <script src="features/feature4.js"></script>
+
 </body>
 </html>
