@@ -15,11 +15,13 @@ For each feature: what you checked by hand, what happened, and any bugs you foun
 | --- | --- | --- | --- |
 | | | | |
 
-## Feature 3: [name] (tested by [name])
+## Feature 3:Results Display (tested by [Marieta Shahvaladyan])
 
 | What I checked | Expected | What happened | OK? |
 | --- | --- | --- | --- |
-| | | | |
+| Final score| Shows score out of 100|Score displayed correctly | Yes|
+| Result massage| Shows a message based on score| Message displayed correctly| Yes |
+| Play Again button | Restarts the quiz | Quiz restarted | Yes |
 
 ## Feature 4: [name] (tested by [name])
 
