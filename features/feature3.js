@@ -1,3 +1,4 @@
+
 function showResults(finalScore) {
   document.getElementById("feature2").hidden = true;
 
@@ -20,5 +21,3 @@ function showResults(finalScore) {
     <button onclick="startQuiz()">Play Again</button>
   `;
 }
-//Feature 3 -Results Display
-//Developed by Marieta Shahvaladyan
