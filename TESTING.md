@@ -2,12 +2,13 @@
 
 For each feature: what you checked by hand, what happened, and any bugs you found and fixed.
 
-## Feature 1: [name] (tested by [name])
+## Feature 1: Quiz Questions & Logic (tested by Ani792)
 
 | What I checked | Expected | What happened | OK? |
 | --- | --- | --- | --- |
-| [e.g. Click "Next" on the last card] | [It goes back to the first card] | [It showed an empty card] | No, fixed in pull request #[number] |
-| | | | |
+| Opened `index.html` and loaded quiz questions and answer choices from `features/feature1.js` | Questions and answer choices display properly | Questions and choices appeared as expected | Yes |
+| Selected a valid answer option | Answer is validated properly | Answer validation worked as expected | Yes |
+| Selected an incorrect answer option and checked browser console (F12) | Handled cleanly without errors | No console or runtime errors occurred | Yes |
 
 ## Feature 2: [name] (tested by [name])
 
@@ -21,11 +22,7 @@ For each feature: what you checked by hand, what happened, and any bugs you foun
 | --- | --- | --- | --- |
 | | | | |
 
-## Feature 4: [name] (tested by [name])
 
-| What I checked | Expected | What happened | OK? |
-| --- | --- | --- | --- |
-| | | | |
 
 ## Checked in both places
 
