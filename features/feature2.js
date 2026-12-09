@@ -1,5 +1,4 @@
 // Feature 2 - Timer Logic by Iveta
-
 let timeLeft = 15;
 let timer;
 
