@@ -11,8 +11,17 @@ Each team member fills in their own section.
 - **Can I explain my code?** Yes, it loads the quiz questions and answer options and checks whether the selected answer matches the right one.
 
 ## Iveta: Timer Feature
+
 - **Tools used:** ChatGPT, Claude
 - **What I used it for:** Writing the countdown logic for the timer.
 - **A prompt that mattered:** How to create a countdown timer in JavaScript for a quiz game?
 - **What I had to correct or check:** I checked that the timer stops when the user answers and calls the checkAnswer function.
 - **Can I explain my code?** Yes, it uses setInterval to decrease the time variable and displays it on the screen.
+
+## Marieta: Feature 3 - Results Display (features/feature3.js)
+
+-   **Tools used:** ChatGPT, Claude
+-   **What I used it for:** Writing the logic to calculate the final score, display the result message based on points, and handle the "Play Again" button.
+-   **A prompt that mattered:** How to calculate the final quiz score and show different result messages based on the score in JavaScript?
+-   **What I had to correct or check:** I checked that the final score displays correctly out of 100 and tested the "Play Again" button to make sure it properly restarts the quiz.
+-   **Can I explain my code?** Yes, it takes the user's score, updates the HTML text with a custom message depending on how well they did, and sets up an event listener to reload the game state when the user clicks "Play Again".  
