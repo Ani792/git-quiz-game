@@ -1,4 +1,3 @@
-
 const questions = [
   // EASY QUESTIONS (1-10)
   {
