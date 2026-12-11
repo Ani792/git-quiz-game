@@ -49,3 +49,21 @@ jobs:
             fi
           done
           echo "Documentation files are non-empty"
+       
+          # Verify timer feature integration (HTML element and JS function)
+      - name: Check Timer Feature
+        run: |
+          # Check if the timer element exists in HTML
+          if ! grep -q 'id="timer"' index.html; then
+            echo "Error: Element with id='timer' not found in index.html!"
+            exit 1
+          fi
+          
+        
+          # Check if the startTimer function exists in any JS file
+          if ! grep -rq "function startTimer" --include="*.js" .; then
+            echo "Error: Timer logic (function startTimer) not found in JS files!"
+            exit 1
+          fi
+          
+          echo "Timer feature checks passed successfully!"
