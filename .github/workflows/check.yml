@@ -1,5 +1,4 @@
 # Automatically run checks on push and pull request to catch issues early
-
 name: Project check
 
 on: [push, pull_request]
@@ -35,6 +34,7 @@ jobs:
           done
           echo "All scripts found"
 
+      # Verify every JS file parses cleanly without syntax errors before merge
       - name: Check JavaScript syntax
         run: |
           find . -name "*.js" -not -path "./node_modules/*" -exec node --check {} +
@@ -49,10 +49,3 @@ jobs:
             fi
           done
           echo "Documentation files are non-empty"
-
-
-# Verify every JS file parses cleanly without syntax errors before merge
-      - name: Check JavaScript syntax
-        run: |
-          find . -name "*.js" -not -path "./node_modules/*" -exec node --check {} +
-          echo "JavaScript syntax is valid"
